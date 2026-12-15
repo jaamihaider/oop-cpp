@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+class Customer {
+    string name;
+    int account_number;
+    int balance;
+
+    public:
+    // Inline Constructor
+    inline Customer (string n, int a, int b) : name(n), account_number(a), balance(b) {} 
+
+    void display () {
+        cout << name << '\n';
+        cout << account_number << '\n';
+        cout << balance << '\n';
+    }
+};
+
+int main () {
+    Customer A1("Shashwat", 7, 100);
+    A1.display();
+}
